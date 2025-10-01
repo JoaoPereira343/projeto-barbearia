@@ -1,0 +1,158 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #1f2937;
+    color: #f3f4f6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+.cabecalho {
+    background-color: #1a202c;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+.imagem-do-logotipo {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 9999px;
+}
+
+.conteudo-principal {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    text-align: center;
+}
+
+.cartao-de-formulario {
+    background-color: #1a202c;
+    padding: 2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 /0.1), 0 2px 4px -2px rgb(0 0 0 /0.1);
+    width: 100%;
+    max-width: 24rem;
+}
+
+.titulo {
+    font-size: 1.875rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: #f97316;
+}
+
+.grupo-de-formulario {
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+.grupo-de-formulario label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #6b7280;
+    margin-bottom: 0.25rem;
+}
+
+.grupo-de-formulario input {
+    display: block;
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    background-color: #374151;
+    border: 1px solid #4b5563;
+    border-radius: 0.5rem;
+    color: #f3f4f6;
+    font-size: 1rem;
+}
+
+.grupo-de-formulario input::placeholder {
+    color: #9ca3af;
+}
+
+.grupo-de-formulario input:focus {
+    outline: 2px solid #f97316;
+    outline-offset: 2px;
+}
+
+.esqueceu-senha {
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.esqueceu-senha a {
+    font-size: 0.875rem;
+    color: #f97316;
+    text-decoration: none;
+}
+
+
+.btn-primario {
+    width: 100%;
+    background-color: #f97316;
+    color: #1a202c;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.btn-primario:hover {
+    background-color: #ea580c;
+}
+
+.btn-google {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: #4285f4;
+    color: #f3f4f6;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-google:hover {
+    background-color: #357ae8;
+}
+
+.link-de-registro {
+    font-size: 0.875rem;
+    color: #d1d5db;
+    margin-top: 1rem;
+}
+
+.link-de-registro a {
+    color: #f97316;
+    text-decoration: none;
+}
+
+.rodape {
+    background-color: #1a202c;
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-top: 2rem;
+}
+
+

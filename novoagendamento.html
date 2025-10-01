@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr.Johnn Barber</title>
+
+    <link rel="stylesheet" href="novoagendamento.css">
+    <!-- Importa o arquivo de estilização CSS. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Importa a fonte Inter. -->
+</head>
+
+    <!-- Corpo da página com cor de fundo escura e fonte sans-serif -->
+<body class="body-bg">
+    
+    <header class="cabecalho">
+        <div class="conteiner-de-logotipo">
+            <img src="https://placehold.co/50x50/1a1a1a/e78111?text=LOGO" alt="Logo da Barbearia" class="imagem-do-logotipo">
+            <span class="texto-do-logotipo">Mr.Jhonn Barber</span>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="conteudo-principal">
+        <section class="cartao-de-formulario">
+            <!-- Container principal do formúlario -->
+            <h1 class="titulo">Novo Agendamento</h1>
+
+            <!-- Formúlario de Agendamento -->
+            <form>
+                <!-- Campo de seleção de serviços -->
+                <div class="grupo-de-formulario">
+                    <label for="servico">Serviços:</label>
+                    <select name="servico" id="servico" required>
+                        <option value="">Selecione um serviço</option>
+                        <option value="">Corte Simples - R$ 25,00</option>
+                        <option value="">Barba Simples - R$ 25,00</option>
+                        <option value="">Corte com Navalha - R$ 25,00</option>
+                        <option value="">Combo Corte + Barba - R$ 25,00</option>
+                    </select>
+                </div>
+
+                <!-- Campo de Data -->
+                <div class="grupo-de-formulario">
+                    <label for="data">Data:</label>
+                    <input type="date" id="data" name="data" required>
+                </div>
+
+                <!-- Campo de Horário -->
+                <div class="grupo-de-formulario">
+                    <label for="horario">Horário:</label>
+                    <input type="time" id="horario" name="horario" required>
+                </div>
+
+                <!-- Campo de Seleção de Barbeiro -->
+                <div class="grupo-de-formulario">
+                    <label for="barbeiro">Barbeiro:</label>
+                    <select name="barbeiro" id="barbeiro">
+                        <option value="">Selecione um Barbeiro</option>
+                        <option value="nomedobarbeiro">lorem</option>
+                        <option value="nomedobarbeiro">lorem</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn">Confirmar Agendamento</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        &copy; 2024 Mr.Johnn Barber. Todos os direitos reservados.
+    </footer>
+</body>
+</html>

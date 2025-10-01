@@ -1,0 +1,484 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0f0f0f;
+  color: #fff;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s;
+}
+
+.container {
+  max-width: 1152px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.cabecalho {
+  background-color: #0f0f0f;
+  color: #fff;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 50;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.grupo-de-logotipo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo {
+  height: 2rem;
+  width: 2rem;
+  border-radius: 9999px;
+}
+
+.texto-do-logotipo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #e78111;
+}
+
+.alternancia-de-menu {
+  display: block;
+}
+
+.botao-de-menu {
+  color: #e78111;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.lista-de-menu {
+  display: none;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista-de-menu li {
+  font-weight: 500;
+}
+
+.lista-de-menu a:hover{
+  color: #e78111;
+} 
+
+.secao-heroi {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url(https://placehold.co/1920x1080/0d0d0d/e78111?text=BARBER+SHOP);
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 4rem;
+}
+
+.conteudo-heroico {
+  background-color: rgb(0, 0, 0,0.6);
+  border-radius: 0.75rem;
+  padding: 2rem;
+  max-width: 56rem;
+}
+
+.conteudo-heroico h1 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #e78111;
+  margin-bottom: 1rem;
+}
+
+.conteudo-heroico p {
+  font-size: 1.125rem;
+  color: #e5e7eb;
+  margin-bottom: 2rem;
+}
+
+.botao-heroi {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn {
+  font-weight: 700;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  transition: all 0.3s;
+  text-align: center;
+}
+
+.btn-primario {
+  background-color: #e78111;
+  color: #000;
+}
+
+.btn-primario:hover{
+  background-color: #fff;
+}
+
+.btn-secundario {
+  background-color: #e78111;
+  border: 2px #e78111;
+  color: #000;
+}
+
+.btn-secundario:hover {
+  background-color: #fff;
+  color: #0f0f0f;
+}
+
+.btn.btn-primario.mt-10 {
+  position: relative;
+  top: 2em;
+}
+
+section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+  color: #e78111;
+}
+
+.secao-de-beneficios, .secao-de-avaliacao, .secao-de-galeria {
+  background-color: #1a1a1a;
+}
+
+.secao-de-beneficios, .grade-de-servicos, .secao-de-avaliacao, .secao-de-galeria {
+  display: grid;
+  gap: 2rem;
+  max-width: 1152px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.secao-de-beneficios, .grade-de-servicos {
+  grid-template-columns: repeat(1, minmax(0,1fr));
+}
+
+.cartao-de-beneficios, .cartao-de-servicos {
+  background-color: #242424;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgb(0, 0, 0 / 0.1), 0 2px 4px -2px rgb(0, 0, 0 / 0.1);
+}
+
+.cartao-de-beneficios:hover, .cartao-de-servicos:hover {
+  transform: scale(1.05);
+}
+
+.cartao-de-beneficios img, .cartao-de-servicos img {
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1rem;
+}
+
+.cartao-de-beneficios h3, .cartao-de-servicos h3 {
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #e78111;
+}
+
+.cartao-de-beneficios p, .cartao-de-servicos p {
+  font-size: 0.875rem;
+  color: #d1d5db;
+}
+
+.cartao-de-servicos p {
+  color: #d1d5db;
+  margin-bottom: 0.5rem;
+}
+
+.descricao-do-servico {
+  color: #9ca3af;
+}
+
+.grade-de-galeria {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.imagem-da-galeria {
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgb(0, 0, 0 / 0.1), 0 2px 4px -2px rgb(0, 0, 0 / 0.1);
+}
+
+.secao-de-reserva {
+  background-color: #0f0f0f;
+}
+
+.conteiner-de-reserva {
+  max-width: 1152px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.cartao-do-profissional, .formulario-de-consulta {
+  background-color: #1a1a1a;
+  padding: 2rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgb(0, 0, 0 / 0.1), 0 2px 4px -2px rgb(0, 0, 0 / 0.1);
+  flex: 1;
+}
+
+.conteudo-profissional {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.imagem-do-profissional {
+  width: 8rem;
+  height: 8rem;
+  border-radius: 9999px;
+  border: 2px solid #e78111;
+}
+
+.conteudo-profissional p {
+  color: #d1d5db;
+  font-size: 0.875rem;
+  line-height: 1.6rem;
+  text-align: center;
+}
+
+.formulario-de-consulta .grupo-de-formulario{
+  margin-bottom: 1rem;
+}
+
+.formulario-de-consulta label {
+  display: block;
+  color: #d1d5db;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.formulario-de-consulta input {
+  width: 100%;
+  background-color: #242424;
+  color: #fff;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid transparent;
+  transition: border-color 0.3s;
+}
+
+.formulario-de-consulta input:focus{
+  border-color:#e78111 ;
+  outline: none;
+}
+
+.grade-de-tempo {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 0.5rem;
+}
+
+.tempo-btn {
+  background-color: #242424;
+  color: #d1d5db;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  transition: background-color 0.3s, color 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.tempo-btn:hover {
+  background-color: #e78111;
+  color: #0f0f0f;
+}
+
+.avaliacao-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1152px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cartao-de-avaliacao {
+  background-color: #242424;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgb(0, 0, 0 / 0.1), 0 2px 4px -2px rgb(0, 0, 0 / 0.1);
+  flex: 1;
+}
+
+.cartao-de-avaliacao p {
+  font-style: italic;
+  color: #d1d5db;
+  margin-bottom: 1rem;
+}
+
+.cartao-de-avaliacao .author {
+  font-weight: 600;
+}
+
+.rodape {
+  background-color: #0f0f0f;
+  color: #fff;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.container-de-rodape {
+  max-width: 1152px;
+  margin-left: auto;
+  margin-right: auto;
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.coluna-de-rodape h3 {
+  font-weight: 600;
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  color: #e78111;
+}
+
+.coluna-de-rodape ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.coluna-de-rodape li {
+  margin-bottom: 0.5rem;
+  color: #d1d5db;
+}
+
+.lista-de-contatos li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.map-image {
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgb(0, 0, 0 / 0.1), 0 2px 4px -2px rgb(0, 0, 0 / 0.1);
+}
+
+.texto-de-direitos-autorais {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-top: 3rem;
+}
+
+/* Pagina de serviços */
+
+
+
+
+@media (min-width: 640px) { /* sm breakpoint */
+    .botao-heroi {
+        flex-direction: row;
+        gap: 1rem;
+    }
+    .conteudo-profissional {
+        flex-direction: row;
+        align-items: flex-start;
+        text-align: left;
+    }
+}
+
+@media (min-width: 768px) { /* md breakpoint */
+    .alternancia-de-menu{
+        display: none;
+    }
+    .lista-de-menu {
+        display: flex;
+        gap: 1.5rem;
+    }
+    .grade-de-beneficios{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .grade-de-servicos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .avaliacao-container {
+        flex-direction: row;
+    }
+    .conteiner-de-reserva {
+        flex-direction: row;
+    }
+    .grade-de-galeria {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .container-de-rodape {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+@media (min-width: 1024px) { /* lg breakpoint */
+    .lista-de-menu {
+        gap: 3rem;
+    }
+    .grade-de-beneficios{
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .grade-de-servicos {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+

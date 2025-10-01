@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr.Johnn Barber</title>
+
+    <link rel="stylesheet" href="perfil.css">
+    <!-- Importa o arquivo de estilização CSS. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Importa a fonte Inter. -->
+</head>
+
+<!-- Corpo da página com cor de fundo escura e fonte sans-serif -->
+<body class="body-bg">
+
+    <!-- Cabeçalho -->
+    <header class="cabe]">
+        <div class="conteiner-de-logotipo">
+            <img src="https://placehold.co/50x50/1a1a1a/e78111?text=LOGO" alt="Logo da Barbearia" class="imagem-do-logotipo">
+            <span class="texto-do-logotipo">Mr.Johnn Barber</span>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="conteudo-principal">
+        <section class="cartao-de-perfil">
+            <!-- Container Principal do Perfil -->
+             <h1 class="titulo">Meu Perfil</h1>
+
+            <div class="informacao-de-perfil">
+                <img src="https://placehold.co/100x100/333333/e78111?text=FOTO" alt="Foto do Cliente" class="imagem-do-perfil">
+                <p class="texto-do-perfil">Altere sua imagem de perfil</p>
+            </div>
+
+            <!-- Formulário de Atualização de Dados -->
+            <form>
+                <div class="grupo-de-formulario">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="grupo-de-formulario">
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email" placeholder="Digite seu email" required>
+                </div>
+
+                <div class="grupo-de-formulario">
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" name="telefone" id="telefone" placeholder="(00)99999-9999" required>
+                </div>
+
+                <!-- Campos de Endereço -->
+                <div class="grupo-de-formulario">
+                    <label for="rua">Rua:</label>
+                    <input type="text" id="rua" name="rua" placeholder="Ex: Rua General Carlos Cavalcanti">
+                </div>
+
+                <div class="grupo-de-formulario">
+                    <label for="bairro">Bairro:</label>
+                    <input type="text" id="bairro" name="bairro" placeholder="Ex: Uvaranas">
+                </div>
+
+                <div class="grupo-de-formulario">
+                    <label for="complemento">Complemento:</label>
+                    <input type="text" id="complemento" name="bairro" placeholder="Ex: Apartamento, casa, etc.">
+                </div>
+
+                <!-- Outras Opções -->
+                <div class="grupo-de-formulario">
+                    <label for="mudarsenha">Mudar a senha:</label>
+                    <input type="password" name="mudarsenha" id="mudarsenha" placeholder="*********">
+                </div>
+
+                <div class="grupo-caixa-de-selecao">
+                    <input type="checkbox" id="notificacao" name="notificacao">
+                    <label for="notificacao">Habilitar Notificação</label>
+                </div>
+
+                <button type="submit" class="btn">Salvar Alterações</button>
+            </form>
+
+                 <div class="links-de-rodape">
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Políticas de Privacidade</a>
+                 </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+     <footer class="rodape">
+        &copy; 2024 Mr.Jhonn Barber. Todos os direitos reservados.
+     </footer>
+</body>
+</html>
